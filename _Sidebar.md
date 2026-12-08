@@ -26,4 +26,9 @@
 
 ---
 
+**Developer Tools**
+
+- [Swagger UI](https://petstore.swagger.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbeatrizprietor%2Ficehrm-software%2Fmain%2Fswagger%2Fopenapi.yaml)
+- [OpenAPI Specification](https://github.com/beatrizprietor/icehrm-software/blob/main/swagger/openapi.yaml)
+
 [Project Repository](https://github.com/beatrizprietor/icehrm-software)
