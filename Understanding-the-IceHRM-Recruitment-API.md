@@ -97,12 +97,12 @@ This example illustrates how the Recruitment API can reduce repetitive data entr
 
 ## Related Topics
 
-- [[Configure Your IceHRM API Connection](https://github.com/beatrizprietor/icehrm-software/wiki/Home/Configure-Your-IceHRM-API-Connection)](Configure-Your-IceHRM-API-Connection)
-- [[Authenticate API Requests Using a Personal Access Token](https://github.com/beatrizprietor/icehrm-software/wiki/Home/Authenticate-API-Requests-Using-a-Personal-Access-Token)](Authenticate-API-Requests-Using-a-Personal-Access-Token)
-- [[Retrieve Active Job Postings](https://github.com/beatrizprietor/icehrm-software/wiki/Home/Retrieve-Active-Job-Postings)](Retrieve-Active-Job-Postings)
-- [[Recruitment API Endpoint Reference](https://github.com/beatrizprietor/icehrm-software/wiki/Home/Recruitment-API-Endpoint-Reference)](Recruitment-API-Endpoint-Reference)
+- [[Configure Your IceHRM API Connection](https://github.com/beatrizprietor/icehrm-software/wiki/Understanding-the-IceHRM-Recruitment-API/Configure-Your-IceHRM-API-Connection)](Configure-Your-IceHRM-API-Connection)
+- [[Authenticate API Requests Using a Personal Access Token](https://github.com/beatrizprietor/icehrm-software/wiki/Understanding-the-IceHRM-Recruitment-API/Authenticate-API-Requests-Using-a-Personal-Access-Token)](Authenticate-API-Requests-Using-a-Personal-Access-Token)
+- [[Retrieve Active Job Postings](https://github.com/beatrizprietor/icehrm-software/wiki/Understanding-the-IceHRM-Recruitment-API/Retrieve-Active-Job-Postings)](Retrieve-Active-Job-Postings)
+- [[Recruitment API Endpoint Reference](https://github.com/beatrizprietor/icehrm-software/wiki/Understanding-the-IceHRM-Recruitment-API/Recruitment-API-Endpoint-Reference)](Recruitment-API-Endpoint-Reference)
 
 ## Source Documentation
 
 - [[IceHRM API Documentation](https://icehrm.com/docs/api-docs/)](https://icehrm.com/docs/api-docs/)
-- [[IceHRM Recruitment API](https://icehrm.com/docs/api-docs/recruitment/)](https://icehrm.com/docs/api-docs/recruitment/)****
+- [[IceHRM Recruitment API](https://icehrm.com/docs/api-docs/recruitment/)](https://icehrm.com/docs/api-docs/recruitment/)
