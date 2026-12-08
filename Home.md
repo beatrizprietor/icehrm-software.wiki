@@ -76,6 +76,25 @@ This is an independent academic documentation project and is not an official Ice
 - [IceHRM API Documentation](https://icehrm.com/docs/api-docs/)
 - [IceHRM Recruitment API](https://icehrm.com/docs/api-docs/recruitment/)
 
+## Interactive API Documentation
+
+Explore the IceHRM Recruitment API specification
+using Swagger UI.
+
+The specification documents two read-only endpoints:
+
+- `GET /jobs` — Retrieve active job postings.
+- `GET /job/{id}` — Retrieve job posting details.
+
+It includes authentication, path parameters, HTTP
+response codes, reusable schemas, and JSON examples.
+
+- [Explore the API in Swagger UI](https://petstore.swagger.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbeatrizprietor%2Ficehrm-software%2Fmain%2Fswagger%2Fopenapi.yaml)
+- [View the OpenAPI specification (YAML)](https://github.com/beatrizprietor/icehrm-software/blob/main/swagger/openapi.yaml)
+
+The API server, response schemas, and examples are
+illustrative and intended for educational purposes.
+
 ## Project Information
 
 **Author:** Beatriz Prieto Rodrigues
